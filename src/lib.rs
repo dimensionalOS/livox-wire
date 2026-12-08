@@ -12,7 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-//! The Livox SDK2 wire format, shared by every dimos module that talks to a Mid-360.
+//! The Livox SDK2 wire format for the Mid-360 lidar: packet parsing, pcap
+//! replay and a point/IMU frame pipeline.
 
 pub mod pcap;
 pub mod pipeline;

@@ -2,9 +2,11 @@
 name = "livox-wire"
 version = "0.1.0"
 edition = "2021"
-description = "Livox SDK2 wire format: packet parsing, pcap replay and the point/IMU pipeline shared by dimos' Mid-360 modules"
+description = "Livox SDK2 wire format for the Mid-360 lidar: packet parsing, pcap replay and a point/IMU frame pipeline"
 license = "Apache-2.0"
-repository = "https://github.com/jeff-hykin/livox-wire"
+repository = "https://github.com/dimensionalOS/livox-wire"
+keywords = ["livox", "mid360", "lidar", "sdk2", "pcap"]
+categories = ["science::robotics", "parser-implementations"]
 
 [dependencies]
 crc = "3"
